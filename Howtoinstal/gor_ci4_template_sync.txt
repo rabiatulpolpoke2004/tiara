@@ -1,0 +1,7 @@
+1. Ubah Url Pada File customizer.js lokasinya ada di folder public/assets/template/js/theme-customizer/
+
+2. Ubah Url Pada File fontawesome.css lokasinya ada di folder public/assets/template/css/
+
+3. Ubah Url Pada File icofont.css lokasinya ada di folder public/assets/template/css/
+
+4. Ubah Url Pada File themify.css lokasinya ada di folder public/assets/template/css/
